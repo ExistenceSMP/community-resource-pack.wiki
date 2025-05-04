@@ -1,1 +1,1 @@
-Welcome to the community-resource-pack wiki!
+Welcome to the Existence Community Resource Pack wiki!
