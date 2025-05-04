@@ -1,3 +1,4 @@
 Your submission must abide by the following rules to be eligible for merging:
 
-1. Any models or textures must follow Blockbench's [Minecraft Style Guide](https://www.blockbench.net/wiki/guides/minecraft-style-guide/)
+1. All assets must follow the [Existence Community Guidelines](https://existencesmp.com/rules), especially §3
+2. Any models or textures must follow Blockbench's [Minecraft Style Guide](https://www.blockbench.net/wiki/guides/minecraft-style-guide/)
