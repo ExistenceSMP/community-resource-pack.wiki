@@ -38,6 +38,6 @@ An [instrument definition](https://minecraft.wiki/w/Instrument_definition) must 
 
 # Assets that don't need Item Customization
 
-## Painting
+## Painting Variant
 
 A [painting variant definition](https://minecraft.wiki/w/Painting_variant_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
