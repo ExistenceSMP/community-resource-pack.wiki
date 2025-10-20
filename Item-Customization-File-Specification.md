@@ -12,24 +12,24 @@ Said plain models may point to one or more textures (usually under `assets/<name
 
 ## Equipment Model
 
-TODO
+TODO: write docs
 
 ## Camera Overlay
 
-TODO
+TODO: write docs
 
 ## Tooltip Style
 
-TODO
+TODO: write docs
 
 ## Note Block Sound
 
-TODO
+TODO: write docs
 
 ## Jukebox Song
 
-TODO
+TODO: write docs
 
 ## Instrument
 
-TODO
+TODO: write docs
