@@ -1,5 +1,11 @@
 This document is a rough draft and is meant to provide a starting point for those wanting to create assets for the Community Resource Pack. More detailed information (and example assets for simple additions) will be added at a later date.
 
+# Asset types accessible through vanilla means
+
+## Painting Variant
+
+A [painting variant definition](https://minecraft.wiki/w/Painting_variant_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
+
 # Asset types accessible using Item Customization
 
 ## Item Model
@@ -35,9 +41,3 @@ A [jukebox song definition](https://minecraft.wiki/w/Jukebox_song_definition) mu
 ## Instrument
 
 An [instrument definition](https://minecraft.wiki/w/Instrument_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
-
-# Asset types accessible through vanilla means
-
-## Painting Variant
-
-A [painting variant definition](https://minecraft.wiki/w/Painting_variant_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
