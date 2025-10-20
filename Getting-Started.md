@@ -18,6 +18,7 @@ This tutorial assumes you are a beginner to Git and version control. Feel free t
 # Submitting files
 
 **Read the [Submission Guidelines](https://github.com/ExistenceSMP/community-resource-pack/wiki/Submission-Guidelines) first if you have not already!**
+
 Before you add your files to your fork, you must create a new branch.
 
 1. Open GitHub Desktop and navigate to your fork ("Current repository" dropdown in the top left)
