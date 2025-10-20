@@ -24,7 +24,7 @@ Equipment definitions may point to one or more equipment textures (usually under
 
 ## Camera Overlay
 
-A camera overlay texture is required, located at `assets/<namespace>/textures/misc/<id>.png`.
+A camera overlay texture is required, located at `assets/<namespace>/textures/misc/<id>.png`. See the vanilla textures for an example on how to format these.
 
 ## Tooltip Style
 
