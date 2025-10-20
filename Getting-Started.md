@@ -32,13 +32,13 @@ Before you add your files to your fork, you must create a new branch.
 4. Add or create the files you are submitting (see [Item Customization File Specification](https://github.com/ExistenceSMP/community-resource-pack/wiki/Item-Customization-File-Specification) for examples). Ensure that your files are under [your username's namespace](https://github.com/ExistenceSMP/community-resource-pack/wiki/Submission-Guidelines#:~:text=Your%20assets%20must%20use%20a%20unique%2C%20all%2Dlowercase%20namespace).
 
 5. Commit your files using a descriptive commit message (bottom left)
-<img width="960" height="660" alt="image" src="https://github.com/user-attachments/assets/07cf35bd-ce03-4292-988c-67f50960bc64" /> \
+<img width="960" height="660" alt="image" src="https://github.com/user-attachments/assets/07cf35bd-ce03-4292-988c-67f50960bc64" /><br>
 <img width="1114" height="660" alt="image" src="https://github.com/user-attachments/assets/0e5a4eb6-8bd5-4a9d-8c77-c7f5828b957f" />
 
 6. Publish your branch & push your files (top right)
 7. Navigate to your fork on the GitHub website
 8. Click "Compare & pull request"
-<img width="975" height="191" alt="image" src="https://github.com/user-attachments/assets/a8c271e2-8fd8-4820-9517-ec4aa63b0cd6" /> \
+<img width="975" height="191" alt="image" src="https://github.com/user-attachments/assets/a8c271e2-8fd8-4820-9517-ec4aa63b0cd6" /><br>
 <img width="1291" height="825" alt="image" src="https://github.com/user-attachments/assets/8f1fef09-f759-46d2-8dcd-9a4e9350eb8f" />
 
 9. Fill out the submission checklist (place an x between the square brackets for each item after reading and confirming they are true)
