@@ -1,1 +1,1 @@
-Welcome to the Existence Community Resource Pack wiki!
+Welcome to the Existence Community Resource Pack wiki! See [Getting Started](https://github.com/ExistenceSMP/community-resource-pack/wiki/Getting-Started) to get started.
