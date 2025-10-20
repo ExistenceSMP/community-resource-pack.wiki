@@ -29,7 +29,7 @@ Before you add your files to your fork, you must create a new branch.
 
 <img alt="image" src="https://github.com/user-attachments/assets/48b82998-bd33-4b49-9582-5b3abbde035c" />
 
-4. Add or create the files you are submitting (see [Item Customization File Specification](https://github.com/ExistenceSMP/community-resource-pack/wiki/Item-Customization-File-Specification) for examples). Ensure that your files are under [your username's namespace](https://github.com/ExistenceSMP/community-resource-pack/wiki/Submission-Guidelines#:~:text=Your%20assets%20must%20use%20a%20unique%2C%20all%2Dlowercase%20namespace).
+4. Add or create the files you are submitting (see [File Specification](https://github.com/ExistenceSMP/community-resource-pack/wiki/File-Specification) for examples). Ensure that your files are under [your username's namespace](https://github.com/ExistenceSMP/community-resource-pack/wiki/Submission-Guidelines#:~:text=Your%20assets%20must%20use%20a%20unique%2C%20all%2Dlowercase%20namespace).
 
 5. Commit your files using a descriptive commit message (bottom left)
 <img alt="image" src="https://github.com/user-attachments/assets/07cf35bd-ce03-4292-988c-67f50960bc64" /><br>
