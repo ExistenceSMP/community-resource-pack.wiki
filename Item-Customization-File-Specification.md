@@ -4,7 +4,7 @@ This document is a rough draft and is meant to provide a starting point for thos
 
 ## Item Model
 
-An [`items` model](https://minecraft.wiki/w/Items_model_definition) (`assets/<namespace>/items/<item>.json`) is required. 
+An [`items` model](https://minecraft.wiki/w/Items_model_definition) (`assets/<namespace>/items/<item>.json`) is required (and is what is indexed by Item Customization).
 
 Your `items` model may point to one or more [plain models](https://minecraft.wiki/w/Model) (usually under `/assets/<namespace>/models/item/<model>.json`).
 
