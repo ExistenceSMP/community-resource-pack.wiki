@@ -4,21 +4,21 @@ This document is a rough draft and is meant to provide a starting point for thos
 
 ## Item Model
 
-An [`items` model definition](https://minecraft.wiki/w/Items_model_definition) (`assets/<namespace>/items/<path>.json`) is required (and is what is indexed by Item Customization).
+An [`items` model definition](https://minecraft.wiki/w/Items_model_definition) (`assets/<namespace>/items/<id>.json`) is required (and is what is indexed by Item Customization).
 
-`items` models may point to one or more [plain models](https://minecraft.wiki/w/Model) (usually under `/assets/<namespace>/models/item/<path>.json`).
+`items` models may point to one or more [plain models](https://minecraft.wiki/w/Model) (usually under `/assets/<namespace>/models/item/<id>.json`).
 
-Plain models may point to one or more textures (usually under `assets/<namespace>/textures/item/<path>.png`).
+Plain models may point to one or more textures (usually under `assets/<namespace>/textures/item/<id>.png`).
 
 ## Equipment Model
 
-An [equipment definition](https://minecraft.wiki/w/Equipment) (`assets/<namespace>/equipment/<path>.json`) is required (and is what is indexed by Item Customization).
+An [equipment definition](https://minecraft.wiki/w/Equipment) (`assets/<namespace>/equipment/<id>.json`) is required (and is what is indexed by Item Customization).
 
-Equipment definitions may point to one or more equipment textures (usually under `assets/<namespace>/textures/entity/equipment/<layer_type>/<path>.png`).
+Equipment definitions may point to one or more equipment textures (usually under `assets/<namespace>/textures/entity/equipment/<layer_type>/<id>.png`).
 
 ## Camera Overlay
 
-A camera overlay texture is required, located at `assets/<namespace>/textures/misc/<path>.png`.
+A camera overlay texture is required, located at `assets/<namespace>/textures/misc/<id>.png`.
 
 ## Tooltip Style
 
