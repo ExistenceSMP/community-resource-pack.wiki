@@ -27,11 +27,11 @@ Item customization smithing templates can be configured to specify which customi
 
 TODO
 
+temp workaround: you can edit whole stacks at a time.
+
 ### Clearing configured customizations
 
-TODO
-
-tl;dr use a grindstone
+Item customization smithing templates can have their configured customizations cleared at a [grindstone](<https://minecraft.wiki/w/Grindstone>).
 
 ### Crafting ingredient
 
