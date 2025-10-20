@@ -30,8 +30,8 @@ TODO: write docs
 
 ## Jukebox Song
 
-TODO: write docs
+A [jukebox song definition](https://minecraft.wiki/w/Jukebox_song_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
 
 ## Instrument
 
-TODO: write docs
+An [instrument definition](https://minecraft.wiki/w/Instrument_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
