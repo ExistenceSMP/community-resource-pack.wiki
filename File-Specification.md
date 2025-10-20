@@ -1,6 +1,6 @@
 This document is a rough draft and is meant to provide a starting point for those wanting to create assets for the Community Resource Pack. More detailed information (and example assets for simple additions) will be added at a later date.
 
-# Assets supported by Item Customization
+# Asset Types Accessible Using Item Customization
 
 ## Item Model
 
@@ -36,7 +36,7 @@ A [jukebox song definition](https://minecraft.wiki/w/Jukebox_song_definition) mu
 
 An [instrument definition](https://minecraft.wiki/w/Instrument_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
 
-# Assets that don't need Item Customization
+# Asset Types Accessible Through Vanilla
 
 ## Painting Variant
 
