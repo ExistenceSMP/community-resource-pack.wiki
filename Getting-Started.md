@@ -1,6 +1,6 @@
 So, you've obtained an Item Customization Smithing Template from some Trail Ruins and you want to know how to get started adding custom assets to use with it? You've come to the right place!
 
-This tutorial covers how to contribute to the Community Resource Pack. For help using the Item Customization Smithing Template, see [Item Customization Tutorial](https://github.com/ExistenceSMP/community-resource-pack/wiki/Item-Customization-Tutorial).
+This tutorial covers how to contribute to the Community Resource Pack. For help using the Item Customization Smithing Template, see [Item Customization (In-Game) Tutorial](https://github.com/ExistenceSMP/community-resource-pack/wiki/Item-Customization-(In%E2%80%90Game)-Tutorial).
 
 This tutorial assumes you are a beginner to Git and version control. Feel free to use the `git` CLI instead of the GUI option included in this tutorial, if you know how to do so.
 
