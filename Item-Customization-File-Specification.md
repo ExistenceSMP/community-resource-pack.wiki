@@ -35,3 +35,9 @@ A [jukebox song definition](https://minecraft.wiki/w/Jukebox_song_definition) mu
 ## Instrument
 
 An [instrument definition](https://minecraft.wiki/w/Instrument_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
+
+# Assets that don't need Item Customization
+
+## Painting
+
+A [painting variant definition](https://minecraft.wiki/w/Painting_variant_definition) must be added to the `smp-handler` datapack. Contact igalaxy for more info.
