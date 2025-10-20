@@ -37,7 +37,7 @@ tl;dr use a grindstone
 
 <img alt="image" src="https://github.com/user-attachments/assets/9a22937e-7df3-46d6-aa87-50faffde2d96" />
 
-### Smithing Ingredient
+### Smithing ingredient
 
 Item Customization + Any Item + Resin Clump(s)
 
