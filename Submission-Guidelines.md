@@ -5,3 +5,4 @@ Your submission must abide by the following rules to be eligible for merging:
 3. Your assets must use a **unique, all-lowercase** namespace. This does not mean a unique namespace *per* submission - it just means that all of your assets must be under the same unique namespace
    - For example, the player `ItsPurpleJay` would group all of their assets under the `itspurplejay` namespace (in the `existence_community_resource_pack/assets/itspurplejay/...` folder)
    - The `existence_smp` namespace is reserved for assets added by the Staff team
+4. You must own the rights to (i.e. you must create) all assets that you submit
